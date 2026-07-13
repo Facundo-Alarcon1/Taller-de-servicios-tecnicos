@@ -1,0 +1,11 @@
+# Logs
+*.log
+SistemaSAT.log
+
+# Configuración y credenciales
+.env
+config.php
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
